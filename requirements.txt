@@ -1,0 +1,9 @@
+python-dotenv
+groq
+langchain
+langchain-groq
+langgraph
+pydantic
+python-telegram-bot
+gspread
+google-auth
